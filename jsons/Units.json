@@ -1,7 +1,4 @@
 [
-
-	// Info according to Civilization Wiki and https://www.civfanatics.com/civ5/info/units/gods-and-kings/
-
 	/* Basic units */
 		{
 		"name": "Hazmat Worker",
@@ -296,7 +293,11 @@
 		"upgradesTo": "T-51",
 		"cost": 120,
 		"uniques": ["May Paradrop to [Land] tiles up to [2] tiles away <in [Land] tiles>", "[-1] Sight"],
-		"attackSound": "tankshot"
+		"attackSound": "tankshot",
+		"civilopediaText": [
+			{"text": "Developed by West Tek starting in August 2065, designed for and pressed into service by the US Army during the Sino-American war."},
+			{"text": "First deployed in 2067 on the Alaskan front to counter the Chinese offensive."}
+		]
 	},
 			{
 		"name": "T-51",
@@ -305,7 +306,11 @@
 		"strength": 30,
 		"cost": 160,
 		"uniques": ["May Paradrop to [Land] tiles up to [3] tiles away <in [Land] tiles>", "[-1] Sight"],
-		"attackSound": "tankshot"
+		"attackSound": "tankshot",
+		"civilopediaText": [
+			{"text": "Pinacle of Pre-war mechanized infantry."},
+			{"text": "First deployed in 2067 on the Alaskan front to counter the Chinese offensive."}
+		]
 	},
 				{
 		"name": "T-60",
@@ -314,7 +319,10 @@
 		"strength": 35,
 		"cost": 200,
 		"uniques": ["May Paradrop to [Land] tiles up to [3] tiles away <in [Land] tiles>"],
-		"attackSound": "tankshot"
+		"attackSound": "tankshot",
+		"civilopediaText": [
+			{"text": "Superior to the T-51 and much cheaper to produce."}
+		]
 	},
 
 	// ROBOTS
@@ -389,7 +397,10 @@
 		"cost": 100,
 		"uniques": ["Ignores terrain cost"],
 		"promotions": ["Sentry"],
-		"attackSound": "shot"
+		"attackSound": "shot",
+		"civilopediaText": [
+			{"text": "A floating spherical robot created by RobCo Industries, designed for media broadcasting, advertising, surveillance, and reconnaissance."}
+		]
 	},
 						{
 		"name": "ED-E",
@@ -411,7 +422,10 @@
 		"cost": 150,
 		"strength": 15,
 		"uniques": [],
-		"attackSound": "tankshot"
+		"attackSound": "tankshot",
+		"civilopediaText": [
+			{"text": "A melee combat robot manufactured by RobCo Industries and sold to the US armed forces starting in 2072."}
+		]
 	},
 									{
 		"name": "Sentry Bot",
@@ -422,7 +436,10 @@
 		"strength": 10,
 		"rangedStrength": 15,
 		"uniques": [],
-		"attackSound": "tankshot"
+		"attackSound": "tankshot",
+		"civilopediaText": [
+			{"text": "Frontline unit, perimeter patrol and mobile artillery"}
+		]
 	},
 
 	// UNIQUE UNITS

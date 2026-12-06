@@ -6,917 +6,932 @@ filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
 BuildingIcons/Ban Preservatives
   rotate: false
-  xy: 1787, 454
+  xy: 776, 487
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Ban Toxic Fertilizers
   rotate: false
-  xy: 1787, 454
+  xy: 776, 487
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Courthouse
   rotate: false
-  xy: 1787, 454
+  xy: 776, 487
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Taxes
   rotate: false
-  xy: 1787, 454
+  xy: 776, 487
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Caesar's Slavery
   rotate: false
-  xy: 1520, 72
+  xy: 1147, 629
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Human Tests
   rotate: false
-  xy: 1520, 72
+  xy: 1147, 629
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Human Traffic
   rotate: false
-  xy: 1520, 72
+  xy: 1147, 629
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Slavery
   rotate: false
-  xy: 1520, 72
+  xy: 1147, 629
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 PolicyIcons/Cannibalism
   rotate: false
-  xy: 1520, 72
+  xy: 1147, 629
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Conscription
   rotate: false
-  xy: 1736, 135
+  xy: 884, 487
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Military Schools
   rotate: false
-  xy: 1736, 135
+  xy: 884, 487
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Constitution
   rotate: false
-  xy: 1844, 130
+  xy: 854, 379
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Currency
   rotate: false
-  xy: 1628, 27
+  xy: 854, 271
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Dollar
   rotate: false
-  xy: 966, 751
+  xy: 512, 759
   size: 414, 221
   orig: 414, 221
   offset: 0, 0
   index: -1
 ResourceIcons/Pre-war Money
   rotate: false
-  xy: 966, 751
+  xy: 512, 759
   size: 414, 221
   orig: 414, 221
   offset: 0, 0
   index: -1
-ImprovementIcons/Butchery
-  rotate: false
-  xy: 1520, 180
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Collection Site
-  rotate: false
-  xy: 1875, 238
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Scrapyard
-  rotate: false
-  xy: 1875, 238
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-NationIcons/Brotherhood of Steel
-  rotate: false
-  xy: 1647, 759
-  size: 216, 243
-  orig: 216, 243
-  offset: 0, 0
-  index: -1
-NationIcons/China Remnants
-  rotate: false
-  xy: 726, 140
-  size: 153, 130
-  orig: 153, 130
-  offset: 0, 0
-  index: -1
-NationIcons/New California Republic
-  rotate: false
-  xy: 4, 980
-  size: 1495, 1052
-  orig: 1495, 1052
-  offset: 0, 0
-  index: -1
-ResourceIcons/Ammunition
-  rotate: false
-  xy: 1885, 562
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Ammunition Factory
-  rotate: false
-  xy: 1885, 562
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-TechIcons/Ballistic Weaponry
-  rotate: false
-  xy: 1885, 562
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Animal Remains
-  rotate: false
-  xy: 1659, 351
-  size: 120, 213
-  orig: 120, 213
-  offset: 0, 0
-  index: -1
-BuildingIcons/Fertilizers
-  rotate: false
-  xy: 1659, 351
-  size: 120, 213
-  orig: 120, 213
-  offset: 0, 0
-  index: -1
-ResourceIcons/Atomic Cocktail
-  rotate: false
-  xy: 1767, 243
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Beer
-  rotate: false
-  xy: 810, 398
-  size: 147, 156
-  orig: 147, 156
-  offset: 0, 0
-  index: -1
-ResourceIcons/Clean Water
-  rotate: false
-  xy: 726, 4
-  size: 128, 128
-  orig: 128, 128
-  offset: 0, 0
-  index: -1
-BuildingIcons/Domestic Water
-  rotate: false
-  xy: 726, 4
-  size: 128, 128
-  orig: 128, 128
-  offset: 0, 0
-  index: -1
-BuildingIcons/Plumbing
-  rotate: false
-  xy: 726, 4
-  size: 128, 128
-  orig: 128, 128
-  offset: 0, 0
-  index: -1
-BuildingIcons/River Purifier
-  rotate: false
-  xy: 726, 4
-  size: 128, 128
-  orig: 128, 128
-  offset: 0, 0
-  index: -1
-BuildingIcons/Water Purificator
-  rotate: false
-  xy: 726, 4
-  size: 128, 128
-  orig: 128, 128
-  offset: 0, 0
-  index: -1
-ResourceIcons/Computers
-  rotate: false
-  xy: 1628, 135
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Sunset Sarsaparilla
-  rotate: false
-  xy: 1507, 1532
-  size: 500, 500
-  orig: 500, 500
-  offset: 0, 0
-  index: -1
-StatIcons/Gold
-  rotate: false
-  xy: 1721, 599
-  size: 156, 152
-  orig: 156, 152
-  offset: 0, 0
-  index: -1
-EmojiIcons/Gold
-  rotate: false
-  xy: 1721, 599
-  size: 156, 152
-  orig: 156, 152
-  offset: 0, 0
-  index: -1
-StatIcons/Happiness
-  rotate: false
-  xy: 1325, 288
-  size: 192, 233
-  orig: 192, 233
-  offset: 0, 0
-  index: -1
-EmojiIcons/Happiness
-  rotate: false
-  xy: 1325, 288
-  size: 192, 233
-  orig: 192, 233
-  offset: 0, 0
-  index: -1
-TechIcons/Botany
-  rotate: false
-  xy: 1895, 454
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Garden
-  rotate: false
-  xy: 1895, 454
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Cultivate Forest
-  rotate: false
-  xy: 1895, 454
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Cultivate Jungle
-  rotate: false
-  xy: 1895, 454
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-TechIcons/Desert Power
-  rotate: false
-  xy: 1736, 27
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Domestic Electricity
-  rotate: false
-  xy: 1736, 27
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Electricity in Hospitals
-  rotate: false
-  xy: 1736, 27
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Electricity in Schools
-  rotate: false
-  xy: 1736, 27
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Energy For All Cities
-  rotate: false
-  xy: 1736, 27
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Energy For This City copy
-  rotate: false
-  xy: 1736, 27
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ResourceIcons/Energy
-  rotate: false
-  xy: 1736, 27
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-TechIcons/G.E.C.K.
-  rotate: false
-  xy: 4, 472
-  size: 500, 500
-  orig: 500, 500
-  offset: 0, 0
-  index: -1
-BuildingIcons/G.E.C.K.
-  rotate: false
-  xy: 4, 472
-  size: 500, 500
-  orig: 500, 500
-  offset: 0, 0
-  index: -1
-UnitIcons/Prime G.E.C.K.
-  rotate: false
-  xy: 4, 472
-  size: 500, 500
-  orig: 500, 500
-  offset: 0, 0
-  index: -1
-UnitIcons/Standard G.E.C.K.
-  rotate: false
-  xy: 4, 472
-  size: 500, 500
-  orig: 500, 500
-  offset: 0, 0
-  index: -1
-TechIcons/Water Power
-  rotate: false
-  xy: 1325, 529
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-TileSets/HexaRealm/Tiles/Dinky, the T-Rex
-  rotate: false
-  xy: 512, 278
-  size: 290, 276
-  orig: 290, 276
-  offset: 0, 0
-  index: -1
-TileSets/HexaRealm/Tiles/Nuka Cola Factory
-  rotate: false
-  xy: 512, 278
-  size: 290, 276
-  orig: 290, 276
-  offset: 0, 0
-  index: -1
-TileSets/HexaRealm/Tiles/Test
-  rotate: false
-  xy: 810, 278
-  size: 112, 112
-  orig: 112, 112
-  offset: 0, 0
-  index: -1
-UnitIcons/Archimedes
-  rotate: false
-  xy: 1659, 243
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
 BuildingIcons/Energy For ARCHIMEDES
   rotate: false
-  xy: 1659, 243
+  xy: 1208, 521
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Assaultron
-  rotate: false
-  xy: 1533, 572
-  size: 180, 157
-  orig: 180, 157
-  offset: 0, 0
-  index: -1
-UnitIcons/Caesar
-  rotate: false
-  xy: 1787, 352
-  size: 100, 94
-  orig: 100, 94
-  offset: 0, 0
-  index: -1
-UnitIcons/Cannon
-  rotate: false
-  xy: 1895, 346
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Cultivator
-  rotate: false
-  xy: 462, 14
-  size: 256, 256
-  orig: 256, 256
-  offset: 0, 0
-  index: -1
-TechIcons/Hazmat Suit
-  rotate: false
-  xy: 462, 14
-  size: 256, 256
-  orig: 256, 256
-  offset: 0, 0
-  index: -1
-UnitIcons/Hazmat Worker
-  rotate: false
-  xy: 462, 14
-  size: 256, 256
-  orig: 256, 256
-  offset: 0, 0
-  index: -1
-UnitIcons/ED-E
-  rotate: false
-  xy: 1388, 737
-  size: 251, 235
-  orig: 251, 235
-  offset: 0, 0
-  index: -1
-UnitIcons/Eyebot
-  rotate: false
-  xy: 1388, 737
-  size: 251, 235
-  orig: 251, 235
-  offset: 0, 0
-  index: -1
-UnitIcons/Explorer
-  rotate: false
-  xy: 1844, 21
-  size: 100, 101
-  orig: 100, 101
-  offset: 0, 0
-  index: -1
-UnitIcons/Liberator
-  rotate: false
-  xy: 1325, 78
-  size: 187, 202
-  orig: 187, 202
-  offset: 0, 0
-  index: -1
-UnitIcons/Mr. Gutsy
-  rotate: false
-  xy: 4, 67
-  size: 450, 397
-  orig: 450, 397
-  offset: 0, 0
-  index: -1
-UnitIcons/Mr. Handy
-  rotate: false
-  xy: 512, 562
-  size: 446, 410
-  orig: 446, 410
-  offset: 0, 0
-  index: -1
-BuildingIcons/Mr. Handy Factory
-  rotate: false
-  xy: 512, 562
-  size: 446, 410
-  orig: 446, 410
-  offset: 0, 0
-  index: -1
-UnitIcons/Primm Slim
-  rotate: false
-  xy: 1525, 291
-  size: 126, 230
-  orig: 126, 230
-  offset: 0, 0
-  index: -1
-UnitIcons/Protectron
-  rotate: false
-  xy: 966, 33
-  size: 351, 710
-  orig: 351, 710
-  offset: 0, 0
-  index: -1
-UnitIcons/Securitron
-  rotate: false
-  xy: 1507, 1010
-  size: 485, 514
-  orig: 485, 514
-  offset: 0, 0
-  index: -1
-UnitIcons/Sentry Bot
-  rotate: false
-  xy: 1885, 670
-  size: 152, 173
-  orig: 152, 173
-  offset: 0, 0
-  index: -1
-UnitIcons/Victor
-  rotate: false
-  xy: 1871, 851
-  size: 168, 151
-  orig: 168, 151
-  offset: 0, 0
-  index: -1
-BuildingIcons/Victor
-  rotate: false
-  xy: 1871, 851
-  size: 168, 151
-  orig: 168, 151
-  offset: 0, 0
-  index: -1
-
-game2.png
-size: 2048, 256
-format: RGBA8888
-filter: MipMapLinearLinear, MipMapLinearLinear
-repeat: none
 BuildingIcons/Food Storage
   rotate: false
-  xy: 112, 152
+  xy: 1208, 413
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Foundry
   rotate: false
-  xy: 220, 152
+  xy: 1424, 521
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Greenhouse
   rotate: false
-  xy: 328, 152
+  xy: 810, 163
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Greenhouses
   rotate: false
-  xy: 328, 152
+  xy: 810, 163
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/HELIOS One
   rotate: false
-  xy: 544, 152
+  xy: 1070, 305
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hoover Dam
   rotate: false
-  xy: 652, 152
+  xy: 1178, 305
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/Mr. Handy Factory
+  rotate: false
+  xy: 4, 62
+  size: 446, 410
+  orig: 446, 410
+  offset: 0, 0
+  index: -1
 BuildingIcons/Public Hospitals
   rotate: false
-  xy: 1408, 152
+  xy: 1640, 344
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Public Schools
   rotate: false
-  xy: 1516, 152
+  xy: 1748, 344
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Butchery
+  rotate: false
+  xy: 746, 379
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Collection Site
+  rotate: false
+  xy: 1363, 629
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Scrapyard
+  rotate: false
+  xy: 1363, 629
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Fishing Boats
   rotate: false
-  xy: 4, 44
+  xy: 1100, 413
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Fort
   rotate: false
-  xy: 112, 44
+  xy: 1316, 412
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Refrigerator
   rotate: false
-  xy: 1732, 152
+  xy: 1424, 305
   size: 100, 100
   orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Brotherhood of Steel
+  rotate: false
+  xy: 1193, 737
+  size: 216, 243
+  orig: 216, 243
+  offset: 0, 0
+  index: -1
+NationIcons/China Remnants
+  rotate: false
+  xy: 1771, 1034
+  size: 153, 130
+  orig: 153, 130
   offset: 0, 0
   index: -1
 NationIcons/Legion
   rotate: false
-  xy: 760, 152
+  xy: 1026, 163
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+NationIcons/New California Republic
+  rotate: false
+  xy: 4, 988
+  size: 1495, 1052
+  orig: 1495, 1052
+  offset: 0, 0
+  index: -1
 NationIcons/New Vegas
   rotate: false
-  xy: 1588, 107
+  xy: 4, 17
   size: 51, 37
   orig: 51, 37
   offset: 0, 0
   index: -1
 PolicyIcons/Bans
   rotate: false
-  xy: 436, 4
+  xy: 746, 108
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Conscription
   rotate: false
-  xy: 1647, 94
+  xy: 746, 50
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Human Tests
   rotate: false
-  xy: 1705, 94
+  xy: 804, 105
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Human Traffic
   rotate: false
-  xy: 1763, 94
+  xy: 862, 105
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Slavery
   rotate: false
-  xy: 1763, 94
+  xy: 862, 105
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/State
   rotate: false
-  xy: 1879, 94
+  xy: 63, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Trading
   rotate: false
-  xy: 1192, 44
+  xy: 1674, 20
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Ammunition
+  rotate: false
+  xy: 931, 637
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ammunition Factory
+  rotate: false
+  xy: 931, 637
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Ballistic Weaponry
+  rotate: false
+  xy: 931, 637
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Animal Remains
+  rotate: false
+  xy: 618, 274
+  size: 120, 213
+  orig: 120, 213
+  offset: 0, 0
+  index: -1
+BuildingIcons/Fertilizers
+  rotate: false
+  xy: 618, 274
+  size: 120, 213
+  orig: 120, 213
+  offset: 0, 0
+  index: -1
+ResourceIcons/Atomic Cocktail
+  rotate: false
+  xy: 458, 55
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Beer
+  rotate: false
+  xy: 776, 595
+  size: 147, 156
+  orig: 147, 156
+  offset: 0, 0
+  index: -1
+ResourceIcons/Clean Water
+  rotate: false
+  xy: 458, 163
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+BuildingIcons/Domestic Water
+  rotate: false
+  xy: 458, 163
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+BuildingIcons/Plumbing
+  rotate: false
+  xy: 458, 163
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+BuildingIcons/River Purifier
+  rotate: false
+  xy: 458, 163
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+BuildingIcons/Water Purificator
+  rotate: false
+  xy: 458, 163
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ResourceIcons/Computers
+  rotate: false
+  xy: 1471, 639
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Fusion Core
   rotate: false
-  xy: 220, 44
+  xy: 1424, 413
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Grenade Rifle
   rotate: false
-  xy: 328, 45
+  xy: 918, 164
   size: 100, 99
   orig: 100, 99
   offset: 0, 0
   index: -1
 BuildingIcons/Grenades Factory
   rotate: false
-  xy: 328, 45
+  xy: 918, 164
   size: 100, 99
   orig: 100, 99
   offset: 0, 0
   index: -1
 UnitIcons/Grenadier
   rotate: false
-  xy: 328, 45
+  xy: 918, 164
   size: 100, 99
   orig: 100, 99
   offset: 0, 0
   index: -1
 ResourceIcons/Pre-war Art
   rotate: false
-  xy: 1192, 152
+  xy: 1748, 560
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Pre-war Books
   rotate: false
-  xy: 1300, 152
+  xy: 1748, 452
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Sculptures
   rotate: false
-  xy: 652, 44
+  xy: 1566, 207
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+ResourceIcons/Sunset Sarsaparilla
+  rotate: false
+  xy: 1507, 1540
+  size: 500, 500
+  orig: 500, 500
+  offset: 0, 0
+  index: -1
 ResourceIcons/Vodka
   rotate: false
-  xy: 1300, 44
+  xy: 1782, 20
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Wine
   rotate: false
-  xy: 1408, 44
+  xy: 566, 55
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+StatIcons/Gold
+  rotate: false
+  xy: 1805, 1172
+  size: 156, 152
+  orig: 156, 152
+  offset: 0, 0
+  index: -1
+EmojiIcons/Gold
+  rotate: false
+  xy: 1805, 1172
+  size: 156, 152
+  orig: 156, 152
+  offset: 0, 0
+  index: -1
+StatIcons/Happiness
+  rotate: false
+  xy: 1417, 747
+  size: 192, 233
+  orig: 192, 233
+  offset: 0, 0
+  index: -1
+EmojiIcons/Happiness
+  rotate: false
+  xy: 1417, 747
+  size: 192, 233
+  orig: 192, 233
+  offset: 0, 0
+  index: -1
+TechIcons/Botany
+  rotate: false
+  xy: 594, 166
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Garden
+  rotate: false
+  xy: 594, 166
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Cultivate Forest
+  rotate: false
+  xy: 594, 166
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Cultivate Jungle
+  rotate: false
+  xy: 594, 166
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Desert Power
+  rotate: false
+  xy: 992, 529
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Domestic Electricity
+  rotate: false
+  xy: 992, 529
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Electricity in Hospitals
+  rotate: false
+  xy: 992, 529
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Electricity in Schools
+  rotate: false
+  xy: 992, 529
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Energy For All Cities
+  rotate: false
+  xy: 992, 529
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Energy For This City copy
+  rotate: false
+  xy: 992, 529
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Energy
+  rotate: false
+  xy: 992, 529
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Fertilizers
   rotate: false
-  xy: 4, 152
+  xy: 992, 421
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+TechIcons/G.E.C.K.
+  rotate: false
+  xy: 4, 480
+  size: 500, 500
+  orig: 500, 500
+  offset: 0, 0
+  index: -1
+BuildingIcons/G.E.C.K.
+  rotate: false
+  xy: 4, 480
+  size: 500, 500
+  orig: 500, 500
+  offset: 0, 0
+  index: -1
+UnitIcons/Prime G.E.C.K.
+  rotate: false
+  xy: 4, 480
+  size: 500, 500
+  orig: 500, 500
+  offset: 0, 0
+  index: -1
+UnitIcons/Standard G.E.C.K.
+  rotate: false
+  xy: 4, 480
+  size: 500, 500
+  orig: 500, 500
+  offset: 0, 0
+  index: -1
+TechIcons/Hazmat Suit
+  rotate: false
+  xy: 1507, 992
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
 TechIcons/Medicine
   rotate: false
-  xy: 868, 152
+  xy: 1242, 197
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Stimpak
   rotate: false
-  xy: 868, 152
+  xy: 1242, 197
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Pre-salt Exploration
   rotate: false
-  xy: 1084, 152
+  xy: 1640, 452
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Roads
   rotate: false
-  xy: 1840, 152
+  xy: 1350, 197
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+TechIcons/Water Power
+  rotate: false
+  xy: 1805, 1332
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 TileSets/HexaRealm/Tiles/Animal Remains
   rotate: false
-  xy: 1948, 196
+  xy: 674, 102
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
+TileSets/HexaRealm/Tiles/Dinky, the T-Rex
+  rotate: false
+  xy: 1100, 521
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 TileSets/HexaRealm/Tiles/Iron
   rotate: false
-  xy: 436, 62
+  xy: 1286, 322
   size: 100, 82
   orig: 100, 82
   offset: 0, 0
   index: -1
+TileSets/HexaRealm/Tiles/Nuka Cola Factory
+  rotate: false
+  xy: 1507, 1256
+  size: 290, 276
+  orig: 290, 276
+  offset: 0, 0
+  index: -1
 TileSets/HexaRealm/Tiles/PNG Test
   rotate: false
-  xy: 1516, 80
+  xy: 674, 30
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
+TileSets/HexaRealm/Tiles/SSN-37-1A
+  rotate: false
+  xy: 1350, 89
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Test
+  rotate: false
+  xy: 1932, 1052
+  size: 112, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+UnitIcons/Archimedes
+  rotate: false
+  xy: 1039, 637
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Assaultron
+  rotate: false
+  xy: 1617, 827
+  size: 180, 157
+  orig: 180, 157
+  offset: 0, 0
+  index: -1
+UnitIcons/Caesar
+  rotate: false
+  xy: 746, 277
+  size: 100, 94
+  orig: 100, 94
+  offset: 0, 0
+  index: -1
+UnitIcons/Cannon
+  rotate: false
+  xy: 1255, 629
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Cultivator
+  rotate: false
+  xy: 512, 495
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+UnitIcons/Hazmat Worker
+  rotate: false
+  xy: 512, 495
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+UnitIcons/ED-E
+  rotate: false
+  xy: 934, 745
+  size: 251, 235
+  orig: 251, 235
+  offset: 0, 0
+  index: -1
+UnitIcons/Eyebot
+  rotate: false
+  xy: 934, 745
+  size: 251, 235
+  orig: 251, 235
+  offset: 0, 0
+  index: -1
+UnitIcons/Explorer
+  rotate: false
+  xy: 1316, 520
+  size: 100, 101
+  orig: 100, 101
+  offset: 0, 0
+  index: -1
+UnitIcons/Ghoul
+  rotate: false
+  xy: 702, 166
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitIcons/Gunslinger
   rotate: false
-  xy: 436, 152
+  xy: 962, 271
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Rifle Factory
   rotate: false
-  xy: 436, 152
+  xy: 962, 271
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Hunting Rifle
   rotate: false
-  xy: 436, 152
+  xy: 962, 271
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Liberator
+  rotate: false
+  xy: 1134, 197
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Mr. Gutsy
+  rotate: false
+  xy: 1532, 531
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Mr. Handy
+  rotate: false
+  xy: 1532, 423
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Nail Shooter
   rotate: false
-  xy: 976, 152
+  xy: 1640, 560
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Pipe Weapons
   rotate: false
-  xy: 976, 152
+  xy: 1640, 560
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Primm Slim
+  rotate: false
+  xy: 1134, 89
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Protectron
+  rotate: false
+  xy: 1242, 89
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ranger
   rotate: false
-  xy: 1624, 152
+  xy: 1532, 315
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Satellites
+  rotate: false
+  xy: 1458, 197
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Scrap Cannon
   rotate: false
-  xy: 544, 44
+  xy: 1458, 89
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Scribe
   rotate: false
-  xy: 1821, 94
+  xy: 920, 106
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
+UnitIcons/Securitron
+  rotate: false
+  xy: 1566, 99
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Sentry Bot
+  rotate: false
+  xy: 458, 299
+  size: 152, 173
+  orig: 152, 173
+  offset: 0, 0
+  index: -1
 UnitIcons/Shielder
   rotate: false
-  xy: 760, 44
+  xy: 1674, 236
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Sledgehammer
   rotate: false
-  xy: 868, 44
+  xy: 1674, 128
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Survivor
   rotate: false
-  xy: 976, 44
+  xy: 1782, 236
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/T-45
   rotate: false
-  xy: 1084, 44
+  xy: 1782, 128
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/T-52
+UnitIcons/T-51
   rotate: false
-  xy: 1084, 44
+  xy: 1782, 128
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/T-60
   rotate: false
-  xy: 1084, 44
+  xy: 1782, 128
   size: 100, 100
   orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Victor
+  rotate: false
+  xy: 1617, 668
+  size: 168, 151
+  orig: 168, 151
+  offset: 0, 0
+  index: -1
+BuildingIcons/Victor
+  rotate: false
+  xy: 1617, 668
+  size: 168, 151
+  orig: 168, 151
   offset: 0, 0
   index: -1

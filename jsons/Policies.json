@@ -160,7 +160,7 @@
             }
         ]
     },
-    {
+        {
         "name": "Democracy",
         "era": "Reconstruction era",
         "priorities": {
@@ -177,52 +177,58 @@
         ],
         "policies": [
             {
-                "name": "Representation",
+                "name": "Election",
                 "uniques": [
-                    "[+1 Culture] [in all cities]"
+                    "[+2 Culture] from every [Wonder]"
                 ],
                 "row": 1,
-                "column": 1
+                "column": 2
             },
             {
                 "name": "Civil Liberties",
+                "requires": ["Election"],
                 "uniques": [
-                    "[+1 Happiness] [in all cities]"
+                    "[+10]% growth [in all cities]",
+                    "[+1 Culture, +1 Happiness] per [4] population [in all cities]"
                 ],
                 "row": 1,
-                "column": 3
+                "column": 4
             },
             {
-                "name": "Popular Mandate",
+                "name": "Parliament",
+                "requires": ["Election"],
                 "uniques": [
-                    "[+15]% Production when constructing [All] buildings [in all cities]"
-                ],
-                "row": 1,
-                "column": 5
-            },
-            {
-                "name": "Public Accountability",
-                "requires": ["Representation", "Civil Liberties"],
-                "uniques": [
-                    "[+10]% [Science] [in all cities]"
+                    "[-10]% [Production] [in all cities]",
+                    "[+10]% [Happiness] [in all cities]"
                 ],
                 "row": 2,
                 "column": 2
             },
             {
-                "name": "Federalism",
-                "requires": ["Civil Liberties", "Popular Mandate"],
+                "name": "Universal Suffrage",
+                "requires": ["Civil Liberties"],
                 "uniques": [
-                    "[+1 Gold] [in all cities]"
+                    "[+10]% growth [in all cities]",
+                    "[+1 Culture, +1 Happiness] per [4] population [in all cities]"
                 ],
                 "row": 2,
                 "column": 4
             },
             {
+                "name": "Public Accountability",
+                "requires": ["Parliament"],
+                "uniques": [
+                    "[-10]% [Gold] [in all cities]",
+                    "[-10]% Unhappiness from [Population] [in all non-occupied cities]"
+                ],
+                "row": 3,
+                "column": 3
+            },
+            {
                 "name": "Democracy Complete",
                 "uniques": [
-                    "[+10]% [Culture] [in all cities]",
-                    "[+10]% [Gold] [in all cities]"
+                    "[+25]% Great Person generation [in all cities]",
+                    "[+10]% [Culture] [in all cities]"
                 ]
             }
         ]
@@ -244,7 +250,7 @@
         ],
         "policies": [
             {
-                "name": "Centralization",
+                "name": "National Rebirth",
                 "uniques": [
                     "[+10]% Production when constructing [Military] units [in all cities]"
                 ],
@@ -252,32 +258,43 @@
                 "column": 1
             },
             {
-                "name": "Militarization",
+                "name": "Cult of Personality",
+                "requires": ["National Rebirth"],
                 "uniques": [
                     "New [Military] units start with [15] XP [in all cities]"
                 ],
-                "row": 1,
-                "column": 5
+                "row": 2,
+                "column": 1
             },
             {
-                "name": "State Propaganda",
-                "requires": ["Centralization"],
+                "name": "Militarism",
+                "requires": ["National Rebirth"],
                 "uniques": [
                     "[+1 Culture] [in all cities]",
                     "[+10]% [Culture] [in all cities]"
                 ],
                 "row": 2,
-                "column": 2
+                "column": 5
             },
             {
-                "name": "Forced Mobilization",
-                "requires": ["Militarization"],
+                "name": "Mass Mobilization",
+                "requires": ["Cult of Personality"],
                 "uniques": [
                     "[+20]% Production when constructing [Military] units [in all cities]",
                     "[-1 Happiness] [in all cities]"
                 ],
-                "row": 2,
-                "column": 4
+                "row": 3,
+                "column": 1
+            },
+            {
+                "name": "Corporatism",
+                "requires": ["Militarism"],
+                "uniques": [
+                    "[+20]% Production when constructing [Military] units [in all cities]",
+                    "[-1 Happiness] [in all cities]"
+                ],
+                "row": 3,
+                "column": 3
             },
             {
                 "name": "Autocracy Complete",
@@ -307,50 +324,62 @@
             {
                 "name": "Expert Administration",
                 "uniques": [
-                    "[+10]% [Science] [in all cities]"
-                ],
-                "row": 1,
-                "column": 1
-            },
-            {
-                "name": "Scientific Planning",
-                "uniques": [
-                    "[+10]% Production when constructing [Science] buildings [in all cities]"
+                    "[+20]% Great Person generation [in all cities]",
+                    "[+10]% Unhappiness from [Population] [in all non-occupied cities]",
+                    "Free Great Person"
                 ],
                 "row": 1,
                 "column": 3
             },
             {
                 "name": "Technical Education",
+                "requires": ["Expert Administration"],
                 "uniques": [
-                    "[+1 Science] [in all cities]"
+                    "[+20]% Great Person generation [in all cities]",
+                    "[+10]% [Production] from every [Public Schools]",
+                    "[+10]% [Science] from every [Public Schools]"
                 ],
-                "row": 1,
+                "row": 2,
+                "column": 1
+            },
+            {
+                "name": "Scientific Planning",
+                "requires": ["Expert Administration"],
+                "uniques": [
+                    "Science gained from research agreements [+50]%",
+                    "[+50]% Production when constructing [Science] buildings [in all cities]"
+                ],
+                "row": 2,
                 "column": 5
             },
             {
-                "name": "Automation",
-                "requires": ["Expert Administration", "Scientific Planning"],
+                "name": "Scientific Institutions",
+                "requires": ["Technical Education"],
                 "uniques": [
-                    "[+10]% [Production] [in all cities]"
+                    "[+2 Science, +2 Gold, +2 Production, +1 Culture] from every specialist [in all cities]",
+                    "[-50]% Food consumption by [Specialists] [in all cities]"
                 ],
-                "row": 2,
-                "column": 2
+                "row": 3,
+                "column": 1
             },
             {
-                "name": "Applied Research",
-                "requires": ["Scientific Planning", "Technical Education"],
+                "name": "Automation",
+                "requires": ["Scientific Planning"],
                 "uniques": [
-                    "[+15]% Production when constructing [All] buildings [in all cities]"
+                    "[+10]% Unhappiness from [Population] [in all non-occupied cities]",
+                    "[-50]% Unhappiness from [Specialists] [in all cities]",
+                    "[+1 Gold, +1 Production] from all [Science] buildings",
+                    "[+1 Gold, +1 Science] from all [Production] buildings"
                 ],
-                "row": 2,
-                "column": 4
+                "row": 3,
+                "column": 5
             },
             {
                 "name": "Technocracy Complete",
                 "uniques": [
-                    "[+15]% [Science] [in all cities]",
-                    "[+10]% [Production] [in all cities]"
+                    "[+35]% Great Person generation [in all cities]",
+                    "[+50]% Yield from every [Great Improvement]",
+                    "Free Great Person"
                 ]
             }
         ]
@@ -373,33 +402,72 @@
             {
                 "name": "Private Property",
                 "uniques": [
-                    "[+1 Gold] from every [Scrapyard]"
+                    "[+10]% [Gold] [in all cities]",
+                    "[2] free [Trader] units appear",
+                    "[-1 Happiness] [in all cities]"
                 ],
                 "row": 1,
                 "column": 1
             },
-            {
-                "name": "Free Enterprise",
-                "uniques": [
-                    "[+15]% [Gold] [in all cities]"
-                ],
-                "row": 1,
-                "column": 3
-            },
-            {
-                "name": "Free Market",
-                "requires": ["Private Property", "Free Enterprise"],
-                "uniques": [
-                    "[+1 Gold] from every [Harbor]"
-                ],
-                "row": 2,
-                "column": 2
-            },
+{
+    "name": "Free Enterprise",
+    "requires": ["Private Property"],
+    "uniques": [
+        "[-10]% [Gold] [in all cities]",
+        "[+50]% [Gold] [in capital]"
+    ],
+    "row": 2,
+    "column": 1
+},
+{
+    "name": "Private Investment",
+    "requires": ["Private Property"],
+    "uniques": [
+        "[Gold] cost of purchasing items in cities [-25]%",
+        "[-50]% Gold cost of acquiring tiles [in all cities]"
+    ],
+    "row": 2,
+    "column": 5
+},
+{
+    "name": "Commercial Networks",
+    "requires": ["Free Enterprise"],
+    "uniques": [
+        "[+2 Gold] from every specialist [in all cities]",
+        "[+2 Gold, +2 Production] from all [Food] buildings",
+        "[-1 Food] from all [Food] buildings"
+
+    ],
+    "row": 3,
+    "column": 1
+},
+{
+    "name": "Industrial Competition",
+    "requires": ["Private Investment"],
+    "uniques": [
+        "[+50]% Production when constructing [Production] buildings [in all cities]",
+        "[+2 Gold, +2 Production] from all [Production] buildings",
+        "[-1 Food] from all [Production] buildings [in all cities]"
+    ],
+    "row": 3,
+    "column": 5
+},
+{
+    "name": "Free Market",
+    "requires": ["Industrial Competition", "Commercial Networks"],
+    "uniques": [
+        "[+10]% [Gold] [in all cities]",
+        "[+10]% [Production] [in all cities]"
+    ],
+    "row": 4,
+    "column": 3
+},
             {
                 "name": "Capitalism Complete",
                 "uniques": [
-                    "[+15]% [Gold] [in all cities]",
-                    "[+10]% [Production] [in all cities]"
+                    "[+40]% growth [in capital]",
+                    "[-10]% growth [in all cities]",
+                    "[+10]% Unhappiness from [Population] [in all non-occupied cities]"
                 ]
             }
         ]
