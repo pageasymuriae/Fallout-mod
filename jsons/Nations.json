@@ -203,6 +203,10 @@
         "outerColor": [125, 0, 125],
         "innerColor": [255, 242, 0],
 		"uniques": [
+                "Starts with [Technocracy] adopted",
+    "Starts with [Technical Education] adopted",
+    "Starts with [Automation] adopted",
+    "[+50]% Culture cost of adopting new Policies <upon adopting [Survivalism Complete]>",
             "Cannot build [Standard G.E.C.K.] units",
             "Free [Standard G.E.C.K.] appears <upon adopting [Survivalism Complete]>",
             "Free [Standard G.E.C.K.] appears <upon adopting [State Complete]>"

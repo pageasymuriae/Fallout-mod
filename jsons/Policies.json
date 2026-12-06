@@ -447,7 +447,7 @@
     "uniques": [
         "[+50]% Production when constructing [Production] buildings [in all cities]",
         "[+2 Gold, +2 Production] from all [Production] buildings",
-        "[-1 Food] from all [Production] buildings [in all cities]"
+        "[-1 Food] from all [Production] buildings"
     ],
     "row": 3,
     "column": 5

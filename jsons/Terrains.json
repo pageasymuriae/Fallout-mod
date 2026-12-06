@@ -1,13 +1,12 @@
 [
 	
 	// WONDERS
-	// Museum of Technology
+	// Fallout 3
 				{
 		"name": "SSN-37-1A",
 		"type": "NaturalWonder",
 		"science": 5,
-		"production": 2,
-		"gold": 2,
+		"production": 3,
 		"occursOn": ["Coast"],
 		"uniques": [
 			"Must be adjacent to [1] [Coast] tiles"
@@ -20,24 +19,52 @@
 	{
 		"name": "Nuka Cola Factory",
 		"type": "NaturalWonder",
+		"defenceBonus": 0.25,
 		"happiness": 1,
 		"food": 3,
 		"gold": 5,
 		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
 		"turnsInto": "Plains",
-		"impassable": true,
+		"uniques": ["Units ending their turn on this terrain take [20] damage"],
 		"unbuildable": true,
 		"weight": 10
 	},
+		{
+		"name": "Museum of Technology",
+		"type": "NaturalWonder",
+		"happiness": 1,
+		"culture": 3,
+		"science": 3,
+		"defenceBonus": 0.25,
+		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
+		"turnsInto": "Plains",
+		"unbuildable": true,
+		"weight": 10
+	},
+			{
+		"name": "Washington Monument",
+		"type": "NaturalWonder",
+		"happiness": 2,
+		"culture": 5,
+		"defenceBonus": -0.25,
+		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
+		"uniques": ["Has an elevation of [6] for visibility calculations"],
+		"turnsInto": "Plains",
+		"unbuildable": true,
+		"weight": 10
+	},
+
+	// New Vegas
 		{
 		"name": "Dinky, the T-Rex",
 		"type": "NaturalWonder",
 		"happiness": 2,
 		"gold": 5,
 		"culture": 5,
+		"defenceBonus": 1,
 		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
+		"uniques": ["Has an elevation of [4] for visibility calculations"],
 		"turnsInto": "Plains",
-		"impassable": true,
 		"unbuildable": true,
 		"weight": 10
 	},
