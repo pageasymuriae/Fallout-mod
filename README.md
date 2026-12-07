@@ -17,7 +17,7 @@ Current development areas include:
 - **Buildings** — Water Purifier and Greenhouses are examples of food buildings. Some simbolic improvements, like "Parlament" and "Currency", are National Wonders, but without production cost.
 - **Units** — Pipe Weapons and Ballistic Weaponry (techs) unlocks most of the military units. In addition, there are Power Armors and unique units, like Ranger and Legion.
 - **Resources** — Ammunition, Clean Water, Animal Remains and other essential post-apocalyptic resources. A Power Armor requires a Fusion Core, which cannot be found in nature. Many advanced buildings require Energy, which also cannot be found in nature and must be earned through Hydro Plants, Solar Plants etc.
-- **Terrains** — Deserts predominate. Forests, jungles, and swamps are rare, but can be cultivated by specific units. Fallout is everywhere, and the civilizations must remove it if they want to grow.
+- **Terrains** — Deserts predominate. Forests are rare, but can be cultivated by specific units. Fallout is everywhere, and the civilizations must remove it if they want to grow.
 - **Religions and city-states** — Children of Atom, Treeminders and other Fallout religions.
 
 **## Installation**

@@ -4,15 +4,13 @@
 		"resourceType": "Bonus",
 		"terrainsCanBeFoundOn": [
 			"Fallout",
-			"Jungle",
 			"Forest"
 		],
 		"food": 1,
 		"improvement": "Plantation",
 		"improvementStats": {"food": 1,"gold": 1},
 		"uniques": [
-			"Generated on every [10] tiles <in [Forest] tiles>",
-			"Generated on every [10] tiles <in [Jungle] tiles>"
+			"Generated on every [10] tiles <in [Forest] tiles>"
 		]
 	},
 	{
@@ -29,9 +27,7 @@
 		"uniques": [
 					"Generated on every [10] tiles <in [Fresh Water] tiles>",
 					"Generated on every [20] tiles <in [Plains] tiles> <in tiles without [Fresh Water]>",
-					"Generated on every [0] tiles <in [Forest] tiles>",
-					"Generated on every [0] tiles <in [Jungle] tiles>",
-					"Generated on every [0] tiles <in [Marsh] tiles>"
+					"Generated on every [0] tiles <in [Forest] tiles>"
 ]
 	},
 	{
@@ -61,9 +57,9 @@
 		"resourceType": "Strategic",
 		"terrainsCanBeFoundOn": [
 			"Fallout",
-			"Marsh",
+			
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Grassland",
 			"Plains",
 			"Desert",
@@ -75,11 +71,7 @@
 		"improvement": "Butchery",
 		"uniques": [
 	"Generated on every [10] tiles <in [{Fresh Water} {Forest}] tiles>",
-			"Generated on every [10] tiles <in [{Fresh Water} {Jungle}] tiles>",
-			"Generated on every [10] tiles <in [{Fresh Water} {Marsh}] tiles>",
-			"Generated on every [20] tiles <in [Forest] tiles> <in tiles without [Fresh Water]>",
-			"Generated on every [20] tiles <in [Jungle] tiles> <in tiles without [Fresh Water]>",
-			"Generated on every [20] tiles <in [Marsh] tiles> <in tiles without [Fresh Water]>"
+			"Generated on every [20] tiles <in [Forest] tiles> <in tiles without [Fresh Water]>"
 		],
 		"majorDepositAmount": {"sparse": 2, "default": 3, "abundant": 4},
 		"minorDepositAmount": {"sparse": 1, "default": 2, "abundant": 3}
@@ -93,7 +85,7 @@
 		"name": "Ammunition",
 		"resourceType": "Strategic",
 		"revealedBy": "Scavenging",
-		"terrainsCanBeFoundOn": ["Jungle", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
+		"terrainsCanBeFoundOn": ["City Ruins", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
 		"production": 1,
 		"improvedBy": ["Scrapyard"],
 		"uniques": [
@@ -106,7 +98,7 @@
 			/* {
 		"name": "Energy Cells",
 		"resourceType": "Strategic",
-		"terrainsCanBeFoundOn": ["Jungle", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
+		"terrainsCanBeFoundOn": ["City Ruins", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
 		"science": 1,
 		"production": 1,
 		"improvedBy": ["Collection site"],
@@ -127,9 +119,9 @@
 			"Snow",
 			"Hill",
 			"Fallout",
-			"Marsh",
+			
 			"Forest",
-			"Jungle"
+			"City Ruins"
 		],
 		"production": 1,
 		"improvement": "Scrapyard",
@@ -148,9 +140,9 @@
 			"Grassland",
 			"Plains",
 			"Hill",
-			"Marsh",
+			
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Fallout"
 		],
 		"production": 1,
@@ -171,9 +163,9 @@
 			"Tundra",
 			"Hill",
 			"Snow",
-			"Marsh",
+			
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Fallout"
 		],
 		"production": 1,
@@ -191,9 +183,9 @@
 		"name": "Uranium",
 		"resourceType": "Strategic",
 		"terrainsCanBeFoundOn": [
-			"Marsh",
+			
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Tundra",
 			"Snow",
 			"Fallout"
@@ -225,7 +217,7 @@
 			{
 		"name": "Computers",
 		"resourceType": "Luxury",
-		"terrainsCanBeFoundOn": ["Jungle", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
+		"terrainsCanBeFoundOn": ["City Ruins", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
 		"science": 2,
 		"culture": 2,
 		"improvedBy": ["Collection site"],
@@ -248,12 +240,12 @@
 		{
 		"name": "Gold Ore", // Not called "Gold" in order to not conflict with siege type units for translations
 		"resourceType": "Luxury",
-		"terrainsCanBeFoundOn": ["Desert","Hill","Forest","Jungle", "Fallout"],
+		"terrainsCanBeFoundOn": ["Desert","Hill","Forest","City Ruins", "Fallout"],
 		"gold": 2,
 		"improvement": "Scrapyard",
 		"uniques": ["Generated with weight [10]",
 					"Doesn't generate naturally <in [Forest] tiles> <in tiles without [Hill]>",
-					"Doesn't generate naturally <in [Jungle] tiles> <in tiles without [Hill]>"]
+					"Doesn't generate naturally <in [City Ruins] tiles> <in tiles without [Hill]>"]
 	},
 	{
 		"name": "Whales",
@@ -296,7 +288,7 @@
 		{
 		"name": "Pre-war Books",
 		"resourceType": "Luxury",
-		"terrainsCanBeFoundOn": ["Jungle", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
+		"terrainsCanBeFoundOn": ["City Ruins", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
 		"science": 2,
 		"culture": 2,
 		"revealedBy": "Writing",
@@ -309,7 +301,7 @@
 			{
 		"name": "Pre-war Money",
 		"resourceType": "Luxury",
-		"terrainsCanBeFoundOn": ["Jungle", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
+		"terrainsCanBeFoundOn": ["City Ruins", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
 		"gold": 1,
 		"culture": 2,
 		"improvedBy": ["Collection site"],
@@ -327,10 +319,10 @@
 		"terrainsCanBeFoundOn": [
 			"Grassland",
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Desert",
 			"Hill",
-			"Marsh",
+			
 			"Snow",
 			"Tundra",
 			"Plains",
@@ -351,10 +343,10 @@
 		"terrainsCanBeFoundOn": [
 			"Grassland",
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Desert",
 			"Hill",
-			"Marsh",
+			
 			"Snow",
 			"Tundra",
 			"Plains",
@@ -377,10 +369,10 @@
 		"terrainsCanBeFoundOn": [
 			"Grassland",
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Desert",
 			"Hill",
-			"Marsh",
+			
 			"Snow",
 			"Tundra",
 			"Plains",
@@ -401,10 +393,10 @@
 		"terrainsCanBeFoundOn": [
 			"Grassland",
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Desert",
 			"Hill",
-			"Marsh",
+			
 			"Snow",
 			"Tundra",
 			"Plains",
@@ -425,10 +417,10 @@
 		"terrainsCanBeFoundOn": [
 			"Grassland",
 			"Forest",
-			"Jungle",
+			"City Ruins",
 			"Desert",
 			"Hill",
-			"Marsh",
+			
 			"Snow",
 			"Tundra",
 			"Plains",
@@ -446,7 +438,7 @@
 		{
 		"name": "Sculptures",
 		"resourceType": "Luxury",
-		"terrainsCanBeFoundOn": ["Jungle", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
+		"terrainsCanBeFoundOn": ["City Ruins", "Forest", "Fallout", "Desert", "Grassland", "Plains"],
 		"culture": 2,
 		"gold": 2,
 		"improvedBy": ["Collection site"],

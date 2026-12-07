@@ -24,16 +24,6 @@
 		],
 		"shortcutKey": "F"
 	},
-			{
-		"name": "Cultivate Jungle",
-		"terrainsCanBeBuiltOn": ["Plains","Grassland"],
-		"techRequired": "Ecology",
-		"turnsToBuild": 40,
-		"uniques": [
-			"Turn this tile into a [Jungle] tile"
-		],
-		"shortcutKey": "J"
-	},
 
 	// Resource-specific
 
@@ -56,7 +46,7 @@
 	},
 		{
 		"name": "Lumber mill",
-		"terrainsCanBeBuiltOn": ["Forest", "Jungle"],
+		"terrainsCanBeBuiltOn": ["Forest"],
 		"turnsToBuild": 7,
 		"production": 1,
 		"gold": 1,
@@ -85,7 +75,7 @@
 	"production": 1,
     "techRequired": "Fertilizers",
     "uniques": [
-		"Does not need removal of [Forest]","Does not need removal of [Jungle]", "Does not need removal of [Marsh]",
+		"Does not need removal of [Forest]",
         "Can only be built to improve a resource",
         "Pillaging this improvement yields approximately [+10 Gold]"
     ],
@@ -103,7 +93,7 @@
 	// Military improvement
 	{
 		"name": "Fort",
-		"terrainsCanBeBuiltOn": ["Plains","Grassland","Desert","Hill","Tundra","Snow","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Plains","Grassland","Desert","Hill","Tundra","Snow","Forest","City Ruins"],
 		"turnsToBuild": 6,
 		"uniques": ["Can be built outside your borders", "Gives a defensive bonus of [50]%"],
 		"shortcutKey": "O"
@@ -112,7 +102,7 @@
 	// Transportation
 	{
 		"name": "Road",
-		"terrainsCanBeBuiltOn": ["Forest", "Coast", "Grassland", "Hill", "Jungle", "Plains", "Tundra", "Snow"],
+		"terrainsCanBeBuiltOn": ["Forest", "Coast", "Grassland", "Hill", "City Ruins", "Plains", "Tundra", "Snow"],
 		"turnsToBuild": 7,
 		"techRequired": "Roads",
 		"uniques": ["Can be built outside your borders", "Costs [1] [Gold] per turn"],
@@ -152,12 +142,6 @@
 		"uniques": ["Can be built outside your borders", "Excluded from map editor"],
 		"shortcutKey": "X"
 	},
-	{
-		"name": "Remove Marsh",
-		"turnsToBuild": 6,
-		"uniques": ["Can be built outside your borders", "Excluded from map editor"],
-		"shortcutKey": "X"
-	},
 
 	// These are unique and have unique in-game checks related to them
 	{
@@ -189,7 +173,7 @@
     // Great Person improvements
 	{
 		"name": "Academy",
-		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","City Ruins"],
 		"science": 8,
 		"uniques": [
             "Removes removable features when built",
@@ -197,34 +181,34 @@
 	},
 	{
 		"name": "Landmark",
-		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","City Ruins"],
 		"culture": 6,
 		"uniques": ["Great Improvement", "Removes removable features when built",
             "Will not be replaced by automated units", "Pillaging this improvement yields approximately [+20 Gold]"]
 	},
 	{
 		"name": "Manufactory",
-		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","City Ruins"],
 		"production": 4,
 		"uniques": ["Great Improvement", "Will not be replaced by automated units",
             "Removes removable features when built", "Pillaging this improvement yields approximately [+20 Gold]"]
 	},
 	{
 		"name": "Customs house",
-		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","City Ruins"],
 		"gold": 4,
 		"uniques": ["Great Improvement", "Removes removable features when built",
             "Will not be replaced by automated units", "Pillaging this improvement yields approximately [+20 Gold]"]
 	},
 	{
 		"name": "Holy site",
-		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","City Ruins"],
 		"faith": 6,
 		"uniques": ["Great Improvement", "Removes removable features when built", "Will not be replaced by automated units", "Pillaging this improvement yields approximately [+20 Gold]"]
 	},
 	{
 		"name": "Citadel",
-		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Grassland","Plains","Desert","Tundra","Snow", "Forest","City Ruins"],
 		"uniques": [
 			"Great Improvement",
 			"Gives a defensive bonus of [100]%",
@@ -254,7 +238,7 @@
 		"name": "Ancient ruins",
 		"terrainsCanBeBuiltOn": ["Land"],
 		"uniques": ["Unpillagable", "Provides a random bonus when entered", "Unbuildable",
-			"Does not need removal of [Forest]", "Does not need removal of [Jungle]"]
+			"Does not need removal of [Forest]", "Does not need removal of [City Ruins]"]
 	},
 	{
 		"name": "City ruins",

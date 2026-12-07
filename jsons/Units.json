@@ -61,7 +61,7 @@
 		"movement": 2,
 		"cost": 70,
 		"requiredTech": "Ecology",
-		"uniques": ["Can build [Cultivate Forest] improvements on tiles", "Can build [Cultivate Jungle] improvements on tiles",  "Can build [all] improvements at a [+200]% rate", "Automation is a primary action"]
+		"uniques": ["Can build [Cultivate Forest] improvements on tiles",  "Can build [all] improvements at a [+200]% rate", "Automation is a primary action"]
 	},
 			{
 		"name": "Explorer",

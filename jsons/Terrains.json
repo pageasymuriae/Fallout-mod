@@ -133,7 +133,7 @@
             "A Region is formed with at least [30]% [Grassland] tiles, with priority [7]",
             "A Region can not contain more [Plains] tiles than [Grassland] tiles",
             "Considered [Desirable] when determining start locations",
-            "Considered [Food] when determining start locations <in [Jungle] Regions>",
+            "Considered [Food] when determining start locations <in [City Ruins] Regions>",
             "Considered [Food] when determining start locations <in [Forest] Regions>",
             "Considered [Food] when determining start locations <in [Hill] Regions>",
             "Considered [Food] when determining start locations <in [Grassland] Regions>",
@@ -334,8 +334,8 @@
 			"Provides a one-time bonus of [+20 Production] to the closest city when cut down <(modified by game speed)> <(modified by game progress up to [1000]%)>",
 			"Blocks line-of-sight from tiles at same elevation",
 			"A Region is formed with at least [30]% [Forest] tiles, with priority [3]",
-			"A Region is formed with at least [35]% [Forest] tiles and [Jungle] tiles, with priority [3]",
-			"A Region can not contain more [Jungle] tiles than [Forest] tiles",
+			"A Region is formed with at least [35]% [Forest] tiles and [City Ruins] tiles, with priority [3]",
+			"A Region can not contain more [City Ruins] tiles than [Forest] tiles",
 			"Considered [Desirable] when determining start locations",
 			"Considered [Production] when determining start locations",
 			"Considered [Food] when determining start locations <in [Forest] Regions>",
@@ -350,52 +350,32 @@
 		]
 	},
 	{
-		"name": "Jungle",
+		"name": "City Ruins",
 		"type": "TerrainFeature",
 		"production": 1,
 		"food": 1,
 		"movementCost": 2,
 		"overrideStats": false,
 		"unbuildable": true,
-		"defenceBonus": 0.20,
+		"defenceBonus": 0.25,
 		"occursOn": [
 			"Plains",
-			"Grassland"
+			"Grassland",
+			"Desert",
+			"Fallout",
+			"Hill",
+			"Tundra",
+			"Snow"
 		],
 		"uniques": [
-			"Rough terrain",
 			"Vegetation",
-			"Rare feature",
-			"Occurs at temperature between [0.25] and [1.0] and humidity between [0.75] and [1.0]",
-			"Becomes [Fallout] when adjacent to [Fallout]",
-			"Provides a one-time bonus of [+2 Food] to the closest city when cut down <(modified by game speed)> <(modified by game progress up to [1000]%)>",			
+			"Occurs at temperature between [-0.5] and [1.0] and humidity between [0.2] and [1.0]",
+			"Becomes [Fallout] when adjacent to [Fallout]",		
 			"Blocks line-of-sight from tiles at same elevation",
-			"[+2] to Fertility for Map Generation",
-			"A Region is formed with at least [30]% [Jungle] tiles, with priority [2]",
-			"A Region is formed with at least [35]% [Jungle] tiles and [Forest] tiles, with priority [2]",
-			"A Region can not contain more [Forest] tiles than [Jungle] tiles",
-			"Considered [Food] when determining start locations <in all except [Grassland] Regions>",
-			"Considered [Desirable] when determining start locations <in all except [Grassland] Regions>",
-			"Every [33] tiles with this terrain will receive a major deposit of a strategic resource."
-		]
-	},
-	{
-		"name": "Marsh",
-		"type": "TerrainFeature",
-		"food": 1,
-		"movementCost": 3,
-		"unbuildable": true,
-		"defenceBonus": -0.15,
-		"occursOn": [
-			"Grassland"
-		],
-		"uniques": [
-			"Occurs at temperature between [0.1] and [0.8] and humidity between [0.85] and [1.0]",
-			"Provides a one-time bonus of [+20 Food] to the closest city when cut down <(modified by game speed)> <(modified by game progress up to [1000]%)>",
-			"Rare feature",
-			"Becomes [Fallout] when adjacent to [Fallout]",
-			"[-2] to Fertility for Map Generation",
-			"Every [9] tiles with this terrain will receive a major deposit of a strategic resource."
+			"A Region is formed with at least [30]% [City Ruins] tiles, with priority [4]",
+			"A Region is formed with at least [35]% [City Ruins] tiles and [Forest] tiles, with priority [2]",
+			"A Region can not contain more [Forest] tiles than [City Ruins] tiles",
+			"Every [15] tiles with this terrain will receive a major deposit of a strategic resource."
 		]
 	},
 	{
@@ -412,9 +392,8 @@
 			"Tundra",
 			"Snow",
 			"Forest",
-			"Jungle",
-			"Hill",
-			"Marsh"
+			"City Ruins",
+			"Hill"
 		],
 		"defenceBonus": -0.15
 	}

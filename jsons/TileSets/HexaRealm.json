@@ -10,7 +10,6 @@
 		"Grassland + Hill + Fallout + Jungle": ["Grassland + Hill", "Fallout", "JungleG"],
 		"Plains + Fallout + Jungle": ["Plains", "Fallout", "JungleP"],
 		"Plains + Hill + Fallout + Jungle": ["Plains + Hill", "Fallout", "JungleP"],
-		"Grassland + Fallout + Marsh": ["Grassland", "Fallout", "Marsh"],
 		"Desert + Fallout + Oasis": ["Desert", "Fallout", "Oasis"],
 		"Grassland + Fallout + Flood plains": ["Grassland", "Fallout", "Flood plains"],
 		"Plains + Fallout + Flood plains": ["Plains", "Fallout", "Flood plains"],
@@ -25,16 +24,14 @@
 	"Plains + Forest + Iron": ["Plains","Iron", "ForestP"],
 	"Plains + Jungle + Iron": ["Plains","Iron", "JungleP"],
 	"Plains + Hill + Forest + Iron": ["Plains + Hill","Iron","ForestPH"],
-	"Grassland + Marsh + Iron": ["Grassland", "Iron", "Marsh"],
 	// FALLOUT IRON
 	"Tundra + Fallout + Forest + Iron": ["Tundra", "Fallout","Iron", "ForestT"],
 	"Tundra + Hill + Fallout + Forest + Iron": ["Tundra + Hill", "Fallout","Iron","Forest"],
 	"Grassland + Fallout + Forest + Iron": ["Grassland", "Fallout","Iron", "Forest"],
-	"Grassland + Fallout + Jungle + Iron": ["Grassland", "Fallout","Iron", "Jungle"],
+	"Grassland + Fallout + Jungle + Iron": ["Grassland", "Fallout","Iron", "City Ruins"],
 	"Grassland + Hill + Fallout + Forest + Iron": ["Grassland + Hill", "Fallout","Iron","Forest"],
 	"Plains + Fallout + Forest + Iron": ["Plains", "Fallout","Iron", "Forest"],
-	"Plains + Fallout + Jungle + Iron": ["Plains", "Fallout","Iron", "Jungle"],
-	"Plains + Hill + Fallout + Forest + Iron": ["Plains + Hill", "Fallout","Iron","Forest"],
-	"Grassland + Fallout + Marsh + Iron": ["Grassland", "Fallout", "Iron", "Marsh"]
+	"Plains + Fallout + Jungle + Iron": ["Plains", "Fallout","Iron", "City Ruins"],
+	"Plains + Hill + Fallout + Forest + Iron": ["Plains + Hill", "Fallout","Iron","Forest"]
 	}
 }

@@ -102,7 +102,7 @@
 	{
 		"name": "Woodsman",
 		"prerequisites": ["Shock III","Drill III"],
-		"uniques": ["Double movement in [Forest]","Double movement in [Jungle]"],
+		"uniques": ["Double movement in [Forest]","Double movement in [City Ruins]"],
 		"unitTypes": ["Scrapper", "Ballistic"],
         "column": 6,
         "row": 5
@@ -233,8 +233,7 @@
 	},
 			{
 		"name": "Herbalism",
-		"uniques": ["[+10] HP when healing <in [Forest] tiles>",
-	"[+10] HP when healing <in [Jungle] tiles>"]
+		"uniques": ["[+25] HP when healing <in [Forest] tiles>"]
 	},
 				{
 		"name": "Chems",
