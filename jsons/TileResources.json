@@ -233,6 +233,10 @@
 		"name": "Clean Water",
 		"resourceType": "Luxury"
 	},
+			/* {
+		"name": "Nuka Cola Quantum",
+		"resourceType": "Luxury"
+	}, */
 			{
 		"name": "Energy",
 		"resourceType": "Luxury"

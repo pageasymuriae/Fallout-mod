@@ -1,6 +1,7 @@
 [
 	
 	// WONDERS
+
 	// Fallout 3
 				{
 		"name": "SSN-37-1A",
@@ -17,11 +18,11 @@
 	}, 
 	
 	{
-		"name": "Nuka Cola Factory",
+		"name": "Nuka Cola Plant",
 		"type": "NaturalWonder",
 		"defenceBonus": 0.25,
-		"happiness": 1,
-		"food": 3,
+		"production": 2,
+		"food": 2,
 		"gold": 5,
 		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
 		"turnsInto": "Plains",
@@ -53,6 +54,29 @@
 		"unbuildable": true,
 		"weight": 10
 	},
+				/* {
+		"name": "Jefferson Memorial",
+		"type": "NaturalWonder",
+		"happiness": 2,
+		"culture": 5,
+		"defenceBonus": -0.25,
+		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
+		"turnsInto": "Plains",
+		"unbuildable": true,
+		"weight": 10
+	}, 
+	
+	{
+		"name": "Oasis",
+		"type": "NaturalWonder",
+		"happiness": 2,
+		"food": 5,
+		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
+		"turnsInto": "Plains",
+		"unbuildable": true,
+		"weight": 10
+	},
+	*/
 
 	// New Vegas
 		{
@@ -69,6 +93,85 @@
 		"weight": 10
 	},
 
+		/* {
+		"name": "Red Rock Canyon",
+		"type": "NaturalWonder",
+		"production": 2,
+		"gold": 3,
+		"occursOn": ["Plains","Desert","Tundra", "Fallout"],
+		"uniques": [
+			"Must be adjacent to [2] to [6] [Hill] tiles",
+			"Must be adjacent to [0] to [2] [Mountain] tiles"],
+			"Has an elevation of [4] for visibility calculations"]
+		"turnsInto": "Mountain",
+		"impassable": true,
+		"unbuildable": true,
+		"weight": 10
+	}, 
+			{
+		"name": "Black Mountain",
+		"type": "NaturalWonder",
+		"production": 3,
+		"gold": 2,
+		"occursOn": ["Plains","Desert","Tundra", "Fallout"],
+		"uniques": [
+			"Must be adjacent to [2] to [6] [Hill] tiles",
+			"Must be adjacent to [0] to [2] [Mountain] tiles"],
+			"Has an elevation of [4] for visibility calculations"]
+		"turnsInto": "Mountain",
+		"impassable": true,
+		"unbuildable": true,
+		"weight": 10
+	},
+
+	Fallout 4
+
+	 {
+		"name": "Nuka-World",
+		"type": "NaturalWonder",
+		"defenceBonus": 0.25,
+		"happiness": 4,
+		"culture": 4,
+		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
+		"turnsInto": "Plains",
+		"uniques": ["Units ending their turn on this terrain take [20] damage"],
+		"unbuildable": true,
+		"weight": 10
+	},
+		 {
+		"name": "USS Constitution",
+		"type": "NaturalWonder",
+		"culture": 5,
+		"occursOn": ["Plains", "Grassland", "Desert", "Fallout"],
+		"turnsInto": "Plains",
+		"unbuildable": true,
+		"weight": 10
+	}, 
+					{
+		"name": "Glowing Sea",
+		"type": "NaturalWonder",
+		"science": 4,
+		"production": 2,
+		"gold": 2,
+		"occursOn": ["Coast"],
+		"uniques": [
+			"Must be adjacent to [1] [Coast] tiles"
+		],
+		"turnsInto": "Coast",
+		"unbuildable": true,
+		"weight": 10
+	},
+
+	Fallout 76 
+
+	Whitespring Resort;
+	Mothman Museum;
+	Seneca Rocks;
+	Cranberry Bog
+
+	*/
+
+	// Common terrains
 
 	{
 		"name": "Atoll",

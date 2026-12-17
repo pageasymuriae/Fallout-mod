@@ -725,7 +725,7 @@ TileSets/HexaRealm/Tiles/Museum of Technology
   orig: 120, 120
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Tiles/Nuka Cola Factory
+TileSets/HexaRealm/Tiles/Nuka Cola Plant
   rotate: false
   xy: 426, 707
   size: 290, 276
